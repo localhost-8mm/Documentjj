@@ -1,0 +1,40 @@
+import java.io.*;
+class a5al
+{
+public static void main(String a[])
+{
+String fname=a[0];
+File f = new File(fname);
+int num=0;
+if(f.isDirectory())
+{
+System.out.println("Given file"+fname" is directory :");
+System.out.println("Listof files are :");
+String s[]=f.list();
+for(int i=0; i<s.length; i++)
+{ 
+File f1= new File(frame, s[i]);
+if(fl.isFile())
+{
+num++;
+System.out.println(s[i]);
+}
+else System.out.println("\n"+s[1]+" is a sub directory");
+}
+System.out.println("\nNumber of files are: "+num);
+}
+else
+{
+if(f.exists())
+{
+System.out.println("\n"+fname+" is a File ");
+System.out.println("Details of "+fname+" are:");
+System.out.println("Path of file is "+f.getPath());
+System.out.println("Absolute Path of file is "+f.getAbsolutePath());
+System.out.println("Size of file is "+f.length());
+}
+else System.out.println(fname+" file is not present ");
+}
+}
+}
+

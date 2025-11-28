@@ -1,0 +1,78 @@
+import java.util.*;
+abstract class Shape{ 
+public abstract double calc_area(); 
+public abstract double calc_volume();
+}
+class Sphere extends Shape{ 
+private double radius; 
+public Sphere (double r){
+radius=r;
+}
+public double calc_area(){
+return 4*3.142*this.radius*this.radius*this.radius;
+}
+public double calc_volume(){
+return (4/3)*3.142*this.radius*this.radius*this.radius;
+}
+}
+class Cone extends Shape{
+private double r; 
+private double h;
+public Cone(double rad, double height){
+r=rad;
+h=height;
+}
+public double calc_area(){ 
+return 3.142*r*h;
+}
+public double calc_volume(){ 
+return (1.0/3.0)*3.142*r*r*h;
+class Cylinder extends Shape{ 
+private double r; 
+private double h;
+public Cylinder(double rad,double height){
+r=rad;
+h=height;
+}
+public double calc_area(){ 
+return (2*3.142*r*h) + (2*3.142*r*r);
+}
+public double calc_volume(){
+return 2*3.142*r*h;
+}
+}
+class Box extends Shape{ 
+private double l; 
+private double b;
+private double h;
+public Box(double len, double bre, double hei){ 
+1=len;
+b=bre;
+h=hei;
+}
+public double calc_areai){
+return (2*l*b) + (2*b*h) + (2*l*h);
+}
+public double calc_volume(){ 
+return l*b*h;
+}
+}
+public class a2{
+public static void main(String[] args){ 
+Sphere s= new Sphere (4.0); 
+System.out.println("Sphere(4):" + s.calc_area()); 
+System.out.println("Sphere(4):" + s.calc_volume());
+
+Сопе c=new Cone(2.0,4.0);
+System.out.println("Cone(2,4):" + c.calc_area()); 
+System.out.println("Cone(2,4):" + c.calc_volume());
+
+Cylinder cy= new Cylinder(2.0.4.0);
+System.out.println("Cylinder(2,4):" + cy.calc_area()); 
+System.out.println("Cylinder(2,4):" + cy.calc_volume());
+
+Box b= new Box (2.0.3.0.4.0);
+System.out.println("Box(2,3,4):" + b.calc_area()); 
+System.out.println("Box(2,3,4):" + b.calc_volume());
+}
+}

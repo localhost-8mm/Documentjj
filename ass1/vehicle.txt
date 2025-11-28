@@ -1,0 +1,86 @@
+import java.util.Scanner;
+class Vehicle{
+String name;
+int price;
+Scanner sc=new Scanner(System.in); 
+public Vehicle(){ 
+name=null;
+price=0;
+}
+public void accept(){
+System.out.print("Enter Vehicle Name ::"); 
+name=sc.next(); 
+System.out.print("Enter Price ::"); 
+price=sc.nextInt();
+}
+public void display(){
+System.out.print("Vehicle Name :: "+name);
+System.out.print("Price:: "+price);
+}
+}
+class LightMotor Vehicle extends Vehicle{ 
+float milege; 
+Scanner sc=new Scanner(System.in); 
+public LightMotorVehicle(){ 
+milege=0.0f;
+}
+public void accept1(){
+accept();
+System.out.print("Enter Milege ::");
+milege=sc.nextFloat();}
+public void display(){ 
+display(); 
+System.out.print("Milege::"+milege);
+}
+} 
+class HeavyMotorVehicle extends Vehicle{ 
+int tons; 
+Scanner sc=new Scanner(System.in);
+public HeavyMotorVehicle(){ 
+tons=0;
+}
+public void accept1(){
+accept();
+System.out.print("Capacity in tons:: "); 
+tons=sc.nextInt();
+}
+public void displayl()
+display();
+System.out.printini("Capacity :: tons+" tons");
+}
+}
+class a3{
+public static void main(String[] args){ 
+Scanner sc=new Scanner(System.in);
+int ch,n;
+System.out.print("Choose Vehicle::\nl.Light Motor Vehicle\n2.Heavy Motor Vehicle\nChoice :: ");
+ch=sc.nextInt();
+switch(ch){
+case 1:
+System.out.print("Enter Number of Vehicles :: ");
+n=sc.nextInt();
+LightMotor Vehicle[] lmv=new Light Motor Vehicle[n];
+for(int i=0;i<n;i++){
+lmv[i]=new LightMotorVehicle();
+lmv[1].accept1();
+}
+for (int i=0;i<n;i++){
+lmv[i].display();
+}
+break;
+case 2:
+System.out.print("Enter Number Vehicle Name ::");
+n=sc.nextInt();
+HeavyMotorVehicle[] hvm=new HeavyMotorVehicle[n]:
+for (int i=0;i<n;i++){
+hmv[1]=new HeavyMotorVehicle():
+hmv[i].accept1();
+for(int i=0;i<n;i++){
+hmv[i].display();
+}
+break;
+default:
+System.out.println("Invalid Choice");
+}
+}
+

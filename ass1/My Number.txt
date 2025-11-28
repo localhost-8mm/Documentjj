@@ -1,0 +1,47 @@
+import java.io.*;
+class demo
+{
+private int n;
+public demo()
+{
+n=0;
+}
+public demo(int n)
+{
+this.n=n;
+}
+public boolean isPositive()
+{
+return(n<0)?true:false;
+}
+public boolean isNegative()
+{
+return(n<0)?true:false;
+}
+public boolean isZero()
+{
+return(n==0)?true:false;
+}
+public boolean isEven()
+{
+return(n%2==0)?true:false;
+}
+public boolean isodd()
+{
+return(n%2!=0)?true:false;
+}
+}
+class num
+{
+public static void main(String[] args)
+{
+int x=Integer.parseInt(args[0]);
+demo obj=new demo(x);
+System.out.println("ispositive result="+obj.isPositive());
+System.out.println("isnegative result="+obj.isNegative());
+System.out.println("iszero result="+obj.isZero());
+System.out.println("iseven result="+obj.isEven());
+System.out.println("isodd result="+obj.isOdd());
+}
+}
+

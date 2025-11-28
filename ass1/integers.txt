@@ -1,0 +1,59 @@
+import java.io.*;
+import java.awt.event.*;
+import javax.swing.*;
+import java.awt.*;
+
+class Jc extends JFrame
+{
+	private JMenuBar mb;
+	private JMenu m1,m2,m3,m4,m5;
+	private JMenuItem i1,i2,i3,i4,i5,i6,i7,i8,i9,i10,i11,i12;
+	private JRadioButtonMenuItem r1,r2;
+	private ButtonGroup bg;
+	public Jc()
+	{
+		mb=new JMenuBar();
+		setLayout(new BorderLayout());
+		add(mb,BorderLayout.NORTH);
+		JMenu m1=new JMenu("File");
+mb.add(m1);
+		i1=new JMenuItem("Load");
+		m1.add(i1);
+		i2=new JMenuItem("Save");
+		m1.add(i2);
+		m1.addSeparator();
+		i3=new JMenuItem("Exit");
+		m1.add(i3);
+		m2=new JMenu("Compute");
+		mb.add(m2);
+		i4=new JMenuItem("Sum");
+		m2.add(i4);
+		i5=new JMenuItem("Average");
+		m2.add(i5);
+		i6=new JMenuItem("Maximum");
+		m2.add(i6);
+		i7=new JMenuItem("Minimum");
+		m2.add(i7);
+		i8=new JMenuItem("Median");
+		m2.add(i8);
+		m3=new JMenu("Operations");
+		mb.add(m3);
+		i9=new JMenuItem("Search");
+		m3.add(i9);
+		i10=new JMenuItem("Sort");
+		m3.add(i10);
+		m4=new JMenu();
+		m3.add(m4);
+		r1=new JRadioButtonMenuItem("Ascending");
+		m4.add(r1);
+		r2=new JRadioButtonMenuItem("Descending");
+		m4.add(r2);
+		setSize(300,300);
+		setVisible(true);
+		setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+	}
+	public static void main(String args[])
+	{
+		Jc m=new Jc();
+	}
+}

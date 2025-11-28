@@ -1,0 +1,83 @@
+import java.io.*;
+public class PrimeSeries {
+int n;
+public PrimeSeries(int n) {
+this.n=n;
+}
+public void displayPrime() {
+System.out.println("\nPrime series from 1 to"+n+":");
+for(int i=2;i<n;i++) { 
+boolean isPrime=true;
+int limit=(int)Math.sqrt(i); 
+for(int j=2;j<limit;j++) {
+if(i%j==0){
+isPrime=false;
+break;
+}
+}
+if(isPrime){
+System.out.println(i+" ");
+}
+}
+System.out.println();
+}
+public static void main(String[]args) throws IOException {
+BufferedReader br=new BufferedReader (new InputStreamReader (System.in));
+System.out.print("Enter the limit(positive integer):");
+String input=br.readLine();
+if(input=null||input.trim().isEmpty()) {
+System.out.println("No input provided.Existing.");
+return;
+}
+int n;
+try{
+n=Integer.parseInt (input.trim());
+}
+catch(NumberFormatException e) {
+System.out.println("Invalid number..Existing.");
+return;
+}
+if(n<1) {
+System.out.println("Enter a positive integer greater than 0."); 
+return;
+}
+Primeseries pob=new PrimeSeries (n); 
+pob.displayPrime(); 
+FibonacciSeries fob=new FibonacciSeries (n); 
+fob.displayFibonacci(); 
+SquareSeries sqob=new SquareSeries(n); 
+sqob.displaySquare();
+}
+}
+C
+class FibonacciSeries {
+int n;
+public FibonacciSeries(int n) {
+this.n=n;
+}
+public void displayfibonacci () { 
+System.out.println("\Finbonacci Series("+n+"terms):");
+int f1=0,f2=1;
+if(n>=1) System.out.print(f1+" ");
+if(n >=2) System.out.print(f2+" "); 
+for(int i=3;i<n;i++) { 
+System.out.print(f3+" ");
+f1=f2;
+f2=f3;
+}
+System.out.println();
+}
+}
+class SquareSeries {
+int n; 
+public SquareSeries (int n) {
+this.n=n;
+}
+public void displaySquare() {
+System.out.println("\nSquare Series from 1 to"+n+":");
+for(int i=1;i<n;i++) {
+System.out.print(i*i+" ");
+}
+System.out.println();
+}
+}

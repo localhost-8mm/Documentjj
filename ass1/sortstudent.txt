@@ -1,0 +1,56 @@
+import java.io.*;
+import java.util.Arrays;
+import java.lang.*;
+
+class Studenti{
+
+int roll;
+String name;
+float per;
+
+Student1() {
+roll=0;
+name="";
+per=0.0f;
+}
+
+Student1(int r,String n,float p) {
+roll=r;
+name=n;
+per=p;
+}
+void accept() throws IOException {
+BufferedReader br-new BufferedReader(new InputStreamReader(System.in));
+System.out.println("lnEnter the roll no:");
+roll=Integer.parseInt(br.readLine());
+System.out.println("lnEnter the name:");
+name=br.readLine();
+System.out.println("\nEnter the percentage:");
+per=Float.parseFloatibr.readLine());
+}
+void display() {
+System.out.println("\nRoll Not troll);
+System.out.println("\nName:"tname);
+System.out.println("\nPercentage:*+per);
+} 
+public static void main(String args[]) throws Exception {
+BufferedReader br=new BufferedReader (new InputStreamReader(System.in));
+System.out.print("Enter number of students:");
+int n=Integer.parseInt(br.readLine());
+Student1[]st=new Student1[n];
+for(int i=0;i<n;i++) {
+System.out.println("\nEnter details for student"+(i+1)+":");
+st[i]=new Student1();
+st[i].accept();
+}
+System.out.println("\n------Student Details--------");
+for(int i=0;i<n;i++) {
+st[i].display();
+}
+Arrays.sort(st,(a,b)->Float.compare(a.per,b.per));
+System.out.println("\n-----Student Sorted by Percentage (Ascending)----");
+for(int i=0;i<n;i++) {
+st[i].display();
+}
+}
+}

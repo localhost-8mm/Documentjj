@@ -1,0 +1,72 @@
+import java.util.Scanners;
+class employee{
+int id;
+float salary;
+String name;
+String dept;
+public employee(){
+id=0;
+salary=0.0f;
+name=null;
+depy=null;
+}
+public employee(int id,float salary, String name,String dept){
+this.name=name;
+this.id=id;
+this.dept=dept;
+this.salary=salary;
+}
+public void accept(){
+Scanner scanew Scanner(System.in);
+System.out.print("Enter Name ::");
+name=sc.next();
+System.out.print("Enter ID ::");
+id=sc.nextInt();
+System.out.print("Enter Dept ::");
+dept=sc.next();
+System.out.print("Enter Salary ::");
+salary=sc.nextFloat();
+}
+public void display(){
+System.out.println("Name::"+name);
+System.out.println("ID::"+id);
+System.out.println("Dept::"+dept);
+}
+}
+class manager extends employee{
+float bonus;
+public manager(){
+bonus=0.0f;
+}
+public manager(float bonus){
+this.bonus=bonus;
+}
+public void accept1(){
+accept();
+Scanner sc=new Scanner(System.in); 
+System.out.print("Enter Bonus ::");
+bonus=sc.nextFloat();
+}
+public void displayl(){
+display();
+System.out.print("Salary ::"+(salary+bonus)+"\n\n");
+}
+}
+public class al{
+public static void main(String[] args){
+Scanner scenew Scanner(System.in);
+int n;
+System.out.print("Enter Number of Employees.");
+n=sc.nextInt();
+manager[] m=new manager[n];
+System.out.print("Enter Details of Employees ::\n\n\n"):
+for (int i=0;i<n;i++){
+m[i]=new manager();
+m[i].accept1();
+}
+for(int i=0;i<n;i++){
+m[i].display1();
+}
+}
+}
+

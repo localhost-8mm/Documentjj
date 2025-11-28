@@ -1,0 +1,36 @@
+import java.util.Date:
+import java.text.SimpleDateFormat;
+class date
+{
+public static void main(String []args)
+{
+Date today=new Date();
+SimpleDateFormat f1=new SimpleDateFormat("dd/mm/yyyy");
+System.out.println("Current date is:"+f1.format(today));
+
+SimpleDateFormat f2=new SimpleDateFormat("dd-mm-yyyy");
+System.out.println("Current date is:"+f2.format(today));
+
+SimpleDateFormat f3=new SimpleDateFormat("EEEE mm dd yyyy"); 
+System.out.println("Current date is:"+f3.format(today));
+
+SimpleDateFormat f4=new SimpleDateFormat("EE mm dd HH:mm:SS zzz yyyy");
+System.out.println("Current date is:"+f4.format(today));
+
+SimpleDateFormat f5=new SimpleDateFormat("dd/mm/yyyy HH:SS az");
+System.out.println("Current date is:"+f5.format(today));
+
+SimpleDateFormat f6=new SimpleDateFormat("HH:MM:SS"); 
+System.out.println("Current date is:"+f6.format(today));
+
+SimpleDateFormat f7=new SimpleDateFormat("w");
+System.out.println("Current week of year:"+f7.format(today));
+
+SimpleDateFormat f8=new SimpleDateFormat("w"); 
+System.out.println("Current week of month:"+f8.format(today));
+
+SimpleDateFormat f9=new SimpleDateFormat("D");
+System.out.println("Current day of year:"+f9.format(today));
+}
+}
+

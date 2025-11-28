@@ -1,0 +1,76 @@
+import java.awt.*;
+import java.applet.*;
+import java.awt.event.*;
+/*
+   <applet code="e6a3.java" width=400 height=200>
+   </applet>
+   */
+public class e6a3 extends Applet implements MouseMotionListener,MouseListener,KeyListener
+{
+	String msg=" ";
+	public void init()
+	{
+		setBackground(Color.yellow);
+		addMouseMotionListener(this);
+		addMouseListener(this);
+		addKeyListener(this);
+	}
+	public void paint(Graphics g)
+	{
+		g.drawString(msg,10,10);
+	}
+
+	public void mouseDragged(MouseEvent e)
+	{
+		msg="Mouse Dragged.";
+		repaint();
+	}
+	public void mouseMoved(MouseEvent e)
+	{
+		msg="Mouse Moved.";
+		repaint();
+	}
+
+	public void mouseClicked(MouseEvent e)
+	{
+		msg="Mouse Button"+e.getButton()+"Clicked.";
+		repaint();
+	}
+
+	public void mousePressed(MouseEvent e)
+	{
+		msg="Mouse Button"+e.getButton()+"Pressed.";
+		repaint();
+	}
+
+	public void mouseReleased(MouseEvent e)
+	{
+		msg="Mouse Button Released.";
+		repaint();
+	}
+
+
+	public void mouseEntered(MouseEvent e)
+	{
+	}
+	public void mouseExited(MouseEvent e)
+	{
+	}
+
+	public void keyTyped(KeyEvent e)
+	{
+		msg="Key Typed"+e.getKeyChar();
+		repaint();
+	}
+
+
+	public void keyReleased(KeyEvent e)
+	{
+	}
+	public void keyPressed(KeyEvent e)
+{}
+}
+
+
+
+

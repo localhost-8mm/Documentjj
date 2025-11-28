@@ -1,0 +1,56 @@
+import java.util.Scanner;
+Interface CreditCardInterface {
+public void viewCreditAmount();
+public void useCard(double amount);
+public void payCred(double amount);
+public void increaseLimit(double amount);
+}
+class SliverCardCustomer implements CreditCardInterface{
+protected string name;
+protected String cardnumber;
+protected double creditAmount;
+protected double creditLimit;
+public SilverCardCustome(String name, String cardnumber) {
+this.name = name;
+this.cardnumber = cardnumber;
+this.creditAmount =0;
+this.creditLimit= 50000;
+}
+public void viewCreditAmount() {
+System.out.println("the Credit amount : " + creditAmount);
+}
+public void useCard(double amount) {
+if(amount < creditLimit) {
+creditAmount += amount;
+System.out.println("transaction Successfull");
+}
+}
+public void payCreditdouble amount) {
+if(amount < creditAmount)
+creditAmount -= amount;
+System.out.println("Credit payed Successfully");
+}
+}
+public void increaselimit(double amount) {
+System.out.println(" this feature of increaselimit is not available for SilverCardCustomer ");
+}
+}
+public class CreditCard {
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the name : ");
+String name = sc.nextLine();
+System.out.println("Enter cardNumber : ");
+String cardnumber = sc.nextLine();
+System.out.println("Enter the card Type ( 1 for silver/ 2 for go Id): ");
+int type = sc.nextInt();
+if(type == 1)  {
+SilverCardCustomer s1 = new SilverCardCustomer(name, cardnumber);
+s1.viewCreditAmount();
+s1.useCard(2000);
+s1.payCredit(1500);
+s1.increaseLimit(2000);
+s1.viewCreditAmount();
+}
+}
+}

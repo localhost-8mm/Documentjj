@@ -1,0 +1,33 @@
+import java.io.*;
+class invalidDateException extends Exception
+{
+public String toString()
+{
+return "invalid Date";
+}
+}
+class Mydate
+{
+public static void main(String[] args) throws IOException
+{
+int dd.mm,yyyy;
+BufferedReader br-new BufferedReader(new InputStreamReader(System.in));
+System.out.println("enter a date (dd/mm/yyyy)");
+dd=Integer.parseInt(br.readLine());
+mm=Integer.parseInt(br.readLine());
+yyyy=Integer.parseInt(br.readLine());
+System.out.println(dd+"/"+mm+"/"+yyyy);
+boolean leap=((yyyy%4==0 && yyyy%100!=0) || yyyy%400==0);
+try
+{
+if(dd<=0||mm<=0||yyyy=0||dd>31||mm>12)
+throw new invalidDateException();
+else
+System.out.println("valid date");
+} 
+catch(invalidDateException e)
+{
+System.out.println(e);
+}
+}
+}

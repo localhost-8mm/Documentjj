@@ -1,0 +1,66 @@
+import java.lang.*;
+import javax.swing.*;
+import java.awt.*;
+class JForm extends JFrame
+{
+	JTextField t1,t2;
+	JPanel p1,p2,p3;
+	JRadioButton c1,c2,c3;
+	JCheckBox c4,c5,c6;
+	JLabel l1,l2,l3;
+	ButtonGroup bg;
+
+	public JForm()
+	{
+		p1=new JPanel();
+		p1.setLayout(new FlowLayout());
+				setSize(300,300);
+				ButtonGroup bg=new ButtonGroup();
+				l1=new JLabel("Your name");
+				t1=new JTextField(10);
+				p1.add(l1);
+				p1.add(t1);
+				p2=new JPanel();
+				p2.setLayout(new GridLayout(4,2,12,12));
+				l2=new JLabel("Your class");
+				c1=new JRadioButton("FY");
+				c2=new JRadioButton("SY");
+				c3=new JRadioButton("TY");
+
+
+				l3=new JLabel("Your hobbies");
+				c4=new JCheckBox("Music");
+				c5=new JCheckBox("Dance");
+				c6=new JCheckBox("Sport");
+
+				p2.add(l2);
+				p2.add(l3);
+				p2.add(c1);
+				bg.add(c1);
+				p2.add(c4);
+				p2.add(c2);
+				bg.add(c2);
+				p2.add(c5);
+				p2.add(c3);
+				bg.add(c3);
+				p2.add(c6);
+
+				p3=new JPanel();
+				p3.setLayout(new FlowLayout());
+				t2=new JTextField("new---,class---,hobbies---");
+				p3.add(t2);
+				add(p1,BorderLayout.NORTH);
+				add(p2,BorderLayout.CENTER);
+				add(p3,BorderLayout.SOUTH);
+				setVisible(true);
+				setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+	}
+	public static void main(String args[])
+	{
+		JForm f=new JForm();
+	}
+}
+
+
+
+

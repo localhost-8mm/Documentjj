@@ -1,0 +1,31 @@
+import java.io.*;
+import javax.naming.InsufficientResourcesException;
+class SavingAccount{
+int acno;
+String name;
+double balance;
+public SavingAccount(){
+acno=0;
+name=null;
+balance=500.0;
+}
+public void accept() throws Exception{
+BufferedReader br=new Bufferedheader(new InputStreamReader(System.in));
+System.out.println("enter the account number,name and balance of customer");
+acn0=Integer.parseInt(br.readLine());
+name=br.readLine();
+balance=Double.parseDouble(br.readLine());
+}
+public void withdraw() throws IOException{
+BufferedReader br=new BufferedReader(new InputStreamReader(System.in));
+System.out.println("enter the amt you want to withdraw:");
+double wamt=Double.parseDouble(br.readLine());
+}
+try{
+double bal=balance;
+bal=bal-wamt;
+if(bal<500)
+throw new InsufficientResourcesException("Insufficient balance:");
+balance=balance-wamt;
+System.out.println("Withdrawal Successful");
+}

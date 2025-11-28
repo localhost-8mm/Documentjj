@@ -1,0 +1,38 @@
+import java.io.*;
+class student
+{
+int roll;
+String name;
+float per;
+static int count=0;
+student()
+{
+roll=0;
+паme="";
+per=0.0f;
+count++;
+}
+student(int r,String n,float p)
+{
+roll=r;
+name=n;
+per=p;
+count++:
+}
+static void tocnt()
+{
+System.out.println("count"+ count);
+}
+public void Display ()
+{
+System.out.println("\n Rollno:"+roll+"\n Name:"+name+"\n Percentage:"+per);
+}
+public static void main (String args[])
+{
+student si=new student(1,"alfiya",80.5f);
+student s2=new student(2,"purva",80.5f);
+tocnt();
+sl.Display();
+s2.Display();
+}
+}
